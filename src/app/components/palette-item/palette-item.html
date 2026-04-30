@@ -1,0 +1,14 @@
+<div class="palette-item" (click)="copyToClipboard()">
+  <div 
+    class="color-box" 
+    [style.background]="hex">
+  </div>
+
+  <div class="hex">
+    {{ hex }}
+  </div>
+
+  <div class="copied" *ngIf="copied">
+    Copied!
+  </div>
+</div>

@@ -9,10 +9,17 @@ export const routes: Routes = [
         }
     },
     {
-        path: 'school',
+        path: 'education',
         pathMatch: 'full',
         loadComponent() {
             return import('./pages/education/education').then(m => m.Education);
+        }
+    },
+    {
+        path: 'experience',
+        pathMatch: 'full',
+        loadComponent() {
+            return import('./pages/experience/experience').then(m => m.Experience);
         }
     }
 ];
